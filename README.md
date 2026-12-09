@@ -48,7 +48,6 @@ src/UseControl.Admin    the admin panel UseControl.exe (WPF): views and theme on
 src/UseControl.Localization  every text shown to people, per language
 tests/                  xUnit tests (the Windows tests only use temporary folders and a test key under HKCU)
 legacy/powershell/      the PowerShell version (works today)
-examples/meshcentral/   a VPN-only MeshCentral server for remote access to such PCs
 assets/                 icon
 ```
 
